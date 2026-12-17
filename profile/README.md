@@ -4,10 +4,10 @@
 
 # KinoGlow
 
-**Cinema-Grade IPTV & Media Center — Crafted natively for Apple Silicon Macs.**
+**Cinema Media & Live TV — Private by Design.**
 
+[![Mac App Store](https://img.shields.io/badge/Mac%20App%20Store-Download-0D96F6?style=flat-square&logo=apple&logoColor=white)](https://apps.apple.com/app/id6845756783)
 [![Website](https://img.shields.io/badge/website-kinoglow.com-FFB238?style=flat-square)](https://kinoglow.com)
-[![macOS](https://img.shields.io/badge/macOS-14%2B%20Apple%20Silicon-08080C?style=flat-square&logo=apple)](https://kinoglow.com)
 [![Support](https://img.shields.io/badge/support-Help%20Center-8B5CF6?style=flat-square)](https://kinoglow.com/support)
 [![Privacy](https://img.shields.io/badge/privacy-Zero%20Tracking-2EA043?style=flat-square)](https://kinoglow.com/privacy)
 
@@ -16,6 +16,7 @@
 ---
 
 ### Official Links
+- **Mac App Store:** [Download KinoGlow for Mac](https://apps.apple.com/app/id6845756783) *(7-day free trial, no card required)*
 - **Website:** [kinoglow.com](https://kinoglow.com)
 - **Support & FAQ:** [kinoglow.com/support](https://kinoglow.com/support) — `support@kinoglow.com`
 - **Privacy Policy:** [kinoglow.com/privacy](https://kinoglow.com/privacy) — `privacy@kinoglow.com`
