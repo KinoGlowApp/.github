@@ -15,9 +15,13 @@
 
 ---
 
-### Official Links
+### Official Links & Community
 - **Mac App Store:** [Download KinoGlow for Mac](https://apps.apple.com/app/id6845756783) *(7-day free trial, no card required)*
 - **Website:** [kinoglow.com](https://kinoglow.com)
+- **Bluesky:** [@kinoglow.com](https://bsky.app/profile/did:plc:ccrqvzpctup3m3qva4oxbk6s)
+- **X (Twitter):** [@KinoGlowApp](https://x.com/KinoGlowApp)
+- **YouTube:** [@KinoGlowApp](https://www.youtube.com/@KinoGlowApp)
+- **Reddit:** [r/KinoGlow](https://www.reddit.com/r/KinoGlow) (`u/KinoGlowApp`)
 - **Support & FAQ:** [kinoglow.com/support](https://kinoglow.com/support) — `support@kinoglow.com`
 - **Privacy Policy:** [kinoglow.com/privacy](https://kinoglow.com/privacy) — `privacy@kinoglow.com`
 - **Brand & Press Kit:** [kinoglow.com/press](https://kinoglow.com/press) — `press@kinoglow.com`
